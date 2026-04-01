@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #0f3d2e, #1f7a5c);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.logo-top {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 100px;
+}
+
+spam {
+  color: rgb(38, 113, 224);
+}
+
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 { font-size: 48px; }
+
+.main-btn {
+  padding: 14px 30px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(45deg, #00c896, #00e6a8);
+  color: white;
+  cursor: pointer;
+}
+
+/* BOTÓN ADMIN */
+.admin-btn {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+/* MODAL NORMAL */
+.modal-content {
+  background: white;
+  color: black;
+  padding: 20px;
+  border-radius: 15px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ADMIN GRANDE */
+.admin-content {
+  background: white;
+  color: black;
+  padding: 25px;
+  border-radius: 20px;
+  width: 600px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.close {
+  align-self: flex-end;
+  cursor: pointer;
+}
+
+input, textarea {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  height: 100px;
+}
+
+/* TARJETAS */
+.sugerencia-box {
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 12px;
+  margin-top: 10px;
+  background: #f9f9f9;
+}
+
+/* BOTÓN ELIMINAR TODO */
+.delete-all {
+  margin-top: 10px;
+  background: red;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #0b2e23;
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buzón de Sugerencias 2026</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<img src="image.png" class="logo-top" alt="Logo">
+
+<div class="container">
+  <h1>GOBIERNO ESCOLAR</h1>
+  <h3>INEM</h3>
+  <h2>Buzón de Sugerencias 2026</h2>
+
+  <button class="main-btn" onclick="abrirModal()">Crear sugerencia</button>
+</div>
+
+<!-- BOTÓN ADMIN -->
+<button class="admin-btn" onclick="abrirAdmin()">Admin</button>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+
+    <span class="close" onclick="cerrarModal()">×</span>
+
+    <h3>Crear sugerencia</h3>
+
+    <input type="text" id="nombre" placeholder="Nombre completo *">
+    <input type="text" id="grado" placeholder="Grado * (Ej: 11)">
+    <input type="text" id="seccion" placeholder="Sección * (Ej: 01)">
+    <input type="text" id="modalidad" placeholder="Modalidad (Opcional)">
+
+    <textarea id="texto" placeholder="Escribe tu sugerencia... *"></textarea>
+
+    <button class="send-btn" onclick="enviar()">Enviar</button>
+  </div>
+</div>
+
+<!-- PANEL ADMIN -->
+<div id="adminPanel" class="modal">
+  <div class="admin-content">
+
+    <span class="close" onclick="cerrarAdmin()">×</span>
+
+    <h3>Panel Administrador</h3>
+
+    <input type="password" id="pin" placeholder="Ingrese PIN">
+    <button onclick="verificarPin()">Entrar</button>
+
+    <div id="adminContent" style="display:none;">
+
+      <hr>
+
+      <!-- FILTRO -->
+      <input type="text" id="filtroGrado" placeholder="Filtrar por grado (Ej: 11)" oninput="mostrarSugerencias()">
+
+      <!-- BOTÓN ELIMINAR TODO -->
+      <button class="delete-all" onclick="eliminarTodo()">🗑 Eliminar todo</button>
+
+      <div id="listaSugerencias"></div>
+
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  &copy; Gobierno Escolar 2026 <br>
+  Desarrollado por el Representante de los Estudiantes al Consejo Directivo
+  <br>Sebastian Osorio Medina
+  <br><spam>Media Tecnica - Bases de Datos ITM</spam>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
